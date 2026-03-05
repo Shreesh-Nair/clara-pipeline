@@ -1,0 +1,23 @@
+{
+  "business_hours": {
+    "timezone": "America/Denver",
+    "schedule": [
+      {
+        "days": "Monday-Friday",
+        "start": "08:30",
+        "end": "17:00"
+      }
+    ]
+  },
+  "office_address": "123 Main St, Calgary, AB T2E 1A1",
+  "primary_contact": {
+    "name": "Ben",
+    "phone": "403-555-1234",
+    "email": "info@benselectricsolutions.com"
+  },
+  "emergency_routing_rules": {
+    "description": "Transfer to Ben's cell",
+    "transfer_to": "403-555-7890",
+    "fallback": "Take message, assure callback within 30 minutes"
+  }
+}

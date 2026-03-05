@@ -1,0 +1,56 @@
+{
+  "account_id": "bens_electric_solutions",
+  "company_name": "Ben's Electric Solutions",
+  "business_hours": {
+    "timezone": null,
+    "schedule": [
+      {
+        "days": null,
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "office_address": null,
+  "primary_contact": {
+    "name": "Ben Penoyer",
+    "phone": null,
+    "email": "Ben@Benselectricsolutionsteam.com"
+  },
+  "services_supported": [
+    "electrical",
+    "hot tub installations",
+    "EV chargers",
+    "panel changes",
+    "troubleshooting"
+  ],
+  "emergency_definition": [],
+  "emergency_routing_rules": {
+    "description": null,
+    "transfer_to": null,
+    "fallback": null
+  },
+  "non_emergency_routing_rules": {
+    "description": null,
+    "during_business_hours": null,
+    "after_hours": null
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 60,
+    "max_retries": 1,
+    "fallback_message": null
+  },
+  "integration_constraints": [
+    "never create sprinkler jobs in ServiceTrade"
+  ],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "What are the business hours of Ben's Electric Solutions?",
+    "What is the office address of Ben's Electric Solutions?",
+    "What is the phone number of the primary contact?"
+  ],
+  "notes": "Ben's Electric Solutions is a small electrical company with 2-3 company vans and some subcontractors. They use Jobber as their CRM and are looking to grow their business.",
+  "extracted_at": "2026-03-05T04:35:09.712456+00:00",
+  "extraction_model": "llama-3.3-70b-versatile"
+}

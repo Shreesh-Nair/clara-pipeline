@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+logs/*.log
+data/demo/*/audio*
+data/demo/*/video*
+data/onboarding/*/audio*
+data/onboarding/*/video*

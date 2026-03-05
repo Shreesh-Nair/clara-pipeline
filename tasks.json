@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "account_id": "bens_electric_solutions_team",
+    "task_type": "demo_processed",
+    "status": "completed",
+    "created_at": "2026-03-04T13:09:28.875195+00:00",
+    "updated_at": "2026-03-04T13:09:28.875195+00:00",
+    "details": {
+      "company_name": "Ben's Electric Solutions Team",
+      "version": "v1",
+      "output_dir": "C:\\zentradw\\clara-pipeline\\outputs\\accounts\\bens_electric_solutions_team\\v1"
+    }
+  },
+  {
+    "id": 2,
+    "account_id": "bens_electric_solutions",
+    "task_type": "onboarding_processed",
+    "status": "completed",
+    "created_at": "2026-03-05T02:33:16.741200+00:00",
+    "updated_at": "2026-03-05T02:33:16.741200+00:00",
+    "details": {
+      "company_name": "Ben's Electric Solutions",
+      "version": "v2",
+      "changes_count": 13
+    }
+  },
+  {
+    "id": 3,
+    "account_id": "bens_electric_solutions",
+    "task_type": "demo_processed",
+    "status": "completed",
+    "created_at": "2026-03-05T02:33:49.448365+00:00",
+    "updated_at": "2026-03-05T02:33:49.448365+00:00",
+    "details": {
+      "company_name": "Ben's Electric Solutions",
+      "version": "v1",
+      "output_dir": "C:\\zentradw\\clara-pipeline\\outputs\\accounts\\bens_electric_solutions\\v1"
+    }
+  },
+  {
+    "id": 4,
+    "account_id": "bens_electric_solutions",
+    "task_type": "demo_processed",
+    "status": "completed",
+    "created_at": "2026-03-05T04:13:59.882199+00:00",
+    "updated_at": "2026-03-05T04:13:59.882199+00:00",
+    "details": {
+      "company_name": "Ben's Electric Solutions",
+      "version": "v1",
+      "output_dir": "C:\\zentradw\\clara-pipeline\\outputs\\accounts\\bens_electric_solutions\\v1"
+    }
+  },
+  {
+    "id": 5,
+    "account_id": "bens_electric_solutions",
+    "task_type": "onboarding_processed",
+    "status": "completed",
+    "created_at": "2026-03-05T04:15:07.461739+00:00",
+    "updated_at": "2026-03-05T04:15:07.461739+00:00",
+    "details": {
+      "company_name": "Ben's Electric Solutions",
+      "version": "v2",
+      "changes_count": 8
+    }
+  },
+  {
+    "id": 6,
+    "account_id": "bens_electric_solutions",
+    "task_type": "demo_processed",
+    "status": "completed",
+    "created_at": "2026-03-05T04:35:12.332174+00:00",
+    "updated_at": "2026-03-05T04:35:12.332174+00:00",
+    "details": {
+      "company_name": "Ben's Electric Solutions",
+      "version": "v1",
+      "output_dir": "C:\\zentradw\\clara-pipeline\\outputs\\accounts\\bens_electric_solutions\\v1"
+    }
+  }
+]

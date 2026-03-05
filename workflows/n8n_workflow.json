@@ -1,0 +1,175 @@
+{
+  "name": "Clara Pipeline - Demo to Agent Spec",
+  "nodes": [
+    {
+      "parameters": {},
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [250, 300]
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "mode",
+              "value": "demo"
+            },
+            {
+              "name": "input_dir",
+              "value": "data/demo/case_01"
+            },
+            {
+              "name": "account_id",
+              "value": ""
+            }
+          ]
+        },
+        "options": {}
+      },
+      "name": "Set Pipeline Variables",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [450, 300]
+    },
+    {
+      "parameters": {
+        "command": "python scripts/pipeline.py {{ $json.mode }} --input {{ $json.input_dir }}"
+      },
+      "name": "Execute Pipeline (Demo)",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [650, 200]
+    },
+    {
+      "parameters": {
+        "command": "python scripts/pipeline.py onboarding --input {{ $json.input_dir }} --account {{ $json.account_id }}"
+      },
+      "name": "Execute Pipeline (Onboarding)",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [650, 400]
+    },
+    {
+      "parameters": {
+        "command": "python scripts/pipeline.py batch"
+      },
+      "name": "Execute Pipeline (Batch)",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [650, 600]
+    },
+    {
+      "parameters": {
+        "filePath": "outputs/accounts/*/v1/memo.json"
+      },
+      "name": "Read v1 Memo",
+      "type": "n8n-nodes-base.readFile",
+      "typeVersion": 1,
+      "position": [850, 200]
+    },
+    {
+      "parameters": {
+        "filePath": "outputs/accounts/*/v2/memo.json"
+      },
+      "name": "Read v2 Memo",
+      "type": "n8n-nodes-base.readFile",
+      "typeVersion": 1,
+      "position": [850, 400]
+    },
+    {
+      "parameters": {
+        "filePath": "tasks.json"
+      },
+      "name": "Read Tasks",
+      "type": "n8n-nodes-base.readFile",
+      "typeVersion": 1,
+      "position": [1050, 300]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Set Pipeline Variables",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set Pipeline Variables": {
+      "main": [
+        [
+          {
+            "node": "Execute Pipeline (Demo)",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Execute Pipeline (Onboarding)",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Execute Pipeline (Batch)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Execute Pipeline (Demo)": {
+      "main": [
+        [
+          {
+            "node": "Read v1 Memo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Execute Pipeline (Onboarding)": {
+      "main": [
+        [
+          {
+            "node": "Read v2 Memo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read v1 Memo": {
+      "main": [
+        [
+          {
+            "node": "Read Tasks",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read v2 Memo": {
+      "main": [
+        [
+          {
+            "node": "Read Tasks",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {},
+  "staticData": null,
+  "tags": [],
+  "meta": {
+    "instanceId": "clara-pipeline-automation"
+  }
+}

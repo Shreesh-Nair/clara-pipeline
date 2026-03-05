@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diff Viewer: bens_electric_solutions</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #4CAF50;
+            padding-bottom: 10px;
+        }
+        .summary {
+            background: #e8f5e9;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .version {
+            background: #fafafa;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        .version h2 {
+            margin-top: 0;
+            color: #555;
+        }
+        .v1 {
+            border-left: 4px solid #2196F3;
+        }
+        .v2 {
+            border-left: 4px solid #4CAF50;
+        }
+        pre {
+            background: #f5f5f5;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+        .change {
+            background: #fff3cd;
+            padding: 10px;
+            margin: 10px 0;
+            border-left: 4px solid #ffc107;
+            border-radius: 3px;
+        }
+        .change strong {
+            color: #856404;
+        }
+        .added {
+            background: #d4edda;
+            border-left-color: #28a745;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Account Diff Viewer: Ben's Electric Solutions</h1>
+        
+        <div class="summary">
+            <strong>Account ID:</strong> bens_electric_solutions<br>
+            <strong>Changes:</strong> 8 fields updated<br>
+            <strong>Summary:</strong> Updated business hours, added service call fee and hourly rate, specified preferred email address and after hours dispatch, and added emergency client information
+        </div>
+        
+        <h2>Changes</h2>
+        
+        <div class="change ">
+            <strong>business_hours.schedule[0].days</strong><br>
+            <em>Reason:</em> specified in onboarding call<br>
+            <em>Old:</em> <code>null</code><br>
+            <em>New:</em> <code>"Monday to Friday"</code>
+        </div>
+        
+        <div class="change ">
+            <strong>business_hours.schedule[0].start</strong><br>
+            <em>Reason:</em> specified in onboarding call<br>
+            <em>Old:</em> <code>null</code><br>
+            <em>New:</em> <code>"8:30"</code>
+        </div>
+        
+        <div class="change ">
+            <strong>business_hours.schedule[0].end</strong><br>
+            <em>Reason:</em> specified in onboarding call<br>
+            <em>Old:</em> <code>null</code><br>
+            <em>New:</em> <code>"5:00"</code>
+        </div>
+        
+        <div class="change added">
+            <strong>service_call_fee</strong><br>
+            <em>Reason:</em> specified in onboarding call<br>
+            <em>Old:</em> <code>null</code><br>
+            <em>New:</em> <code>"$115"</code>
+        </div>
+        
+        <div class="change added">
+            <strong>hourly_rate</strong><br>
+            <em>Reason:</em> specified in onboarding call<br>
+            <em>Old:</em> <code>null</code><br>
+            <em>New:</em> <code>"$98"</code>
+        </div>
+        
+        <div class="change added">
+            <strong>preferred_email_address</strong><br>
+            <em>Reason:</em> specified in onboarding call<br>
+            <em>Old:</em> <code>null</code><br>
+            <em>New:</em> <code>"info@bens-electric-solutions-team.com"</code>
+        </div>
+        
+        <div class="change added">
+            <strong>after_hours_dispatch</strong><br>
+            <em>Reason:</em> specified in onboarding call<br>
+            <em>Old:</em> <code>null</code><br>
+            <em>New:</em> <code>false</code>
+        </div>
+        
+        <div class="change added">
+            <strong>emergency_client</strong><br>
+            <em>Reason:</em> specified in onboarding call<br>
+            <em>Old:</em> <code>null</code><br>
+            <em>New:</em> <code>{"name": "G&M Pressure Washing", "address": null, "primary_contact": "Shelly"}</code>
+        </div>
+        
+        
+        <h2>Full Comparison</h2>
+        <div class="comparison">
+            <div class="version v1">
+                <h2>v1 (Demo Call)</h2>
+                <pre>{
+  "account_id": "bens_electric_solutions",
+  "company_name": "Ben's Electric Solutions",
+  "business_hours": {
+    "timezone": null,
+    "schedule": [
+      {
+        "days": null,
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "office_address": null,
+  "primary_contact": {
+    "name": "Ben Penoyer",
+    "phone": null,
+    "email": "Ben@Benselectricsolutionsteam.com"
+  },
+  "services_supported": [
+    "electrical",
+    "hot tub installations",
+    "EV chargers",
+    "panel changes",
+    "troubleshooting"
+  ],
+  "emergency_definition": [],
+  "emergency_routing_rules": {
+    "description": null,
+    "transfer_to": null,
+    "fallback": null
+  },
+  "non_emergency_routing_rules": {
+    "description": null,
+    "during_business_hours": null,
+    "after_hours": null
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 60,
+    "max_retries": 1,
+    "fallback_message": null
+  },
+  "integration_constraints": [
+    "never create sprinkler jobs in ServiceTrade"
+  ],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "What are the business hours of Ben's Electric Solutions?",
+    "What is the office address of Ben's Electric Solutions?",
+    "What is the phone number of the primary contact?"
+  ],
+  "notes": "Ben's Electric Solutions is a small electrical company with 2-3 company vans and some subcontractors. They use Jobber as their CRM and are looking to grow their business.",
+  "extracted_at": "2026-03-05T04:35:09.712456+00:00",
+  "extraction_model": "llama-3.3-70b-versatile"
+}</pre>
+            </div>
+            <div class="version v2">
+                <h2>v2 (Onboarding)</h2>
+                <pre>{
+  "account_id": "bens_electric_solutions",
+  "company_name": "Ben's Electric Solutions",
+  "business_hours": {
+    "timezone": null,
+    "schedule": [
+      {
+        "days": "Monday to Friday",
+        "start": "8:30",
+        "end": "5:00"
+      }
+    ]
+  },
+  "office_address": null,
+  "primary_contact": {
+    "name": "Ben Penoyer",
+    "phone": null,
+    "email": "Ben@Benselectricsolutionsteam.com"
+  },
+  "services_supported": [
+    "electrical",
+    "hot tub installations",
+    "EV chargers",
+    "panel changes",
+    "troubleshooting"
+  ],
+  "emergency_definition": [],
+  "emergency_routing_rules": {
+    "description": null,
+    "transfer_to": null,
+    "fallback": null
+  },
+  "non_emergency_routing_rules": {
+    "description": null,
+    "during_business_hours": null,
+    "after_hours": null
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 60,
+    "max_retries": 1,
+    "fallback_message": null
+  },
+  "integration_constraints": [
+    "never create jobs in ServiceTrade (not mentioned but Jobber is used)"
+  ],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "Office address",
+    "Phone number",
+    "Emergency routing rules",
+    "Non-emergency routing rules"
+  ],
+  "notes": "Uses Jobber for CRM, considering incorporation, has 2-3 company vans and subcontractors",
+  "extracted_at": "2026-03-05T04:15:03.601020+00:00",
+  "extraction_model": "llama-3.3-70b-versatile",
+  "service_call_fee": "$115",
+  "hourly_rate": "$98",
+  "preferred_email_address": "info@bens-electric-solutions-team.com",
+  "preferred_phone_number": null,
+  "after_hours_dispatch": false,
+  "emergency_client": {
+    "name": "G&M Pressure Washing",
+    "address": null,
+    "primary_contact": "Shelly"
+  },
+  "version": "v2"
+}</pre>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

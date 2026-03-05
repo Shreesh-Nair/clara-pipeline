@@ -1,0 +1,50 @@
+{
+  "account_id": "bens_electric_solutions_team",
+  "company_name": "Ben's Electric Solutions Team",
+  "business_hours": {
+    "timezone": null,
+    "schedule": [
+      {
+        "days": "Monday-Friday",
+        "start": "08:30",
+        "end": "17:00"
+      }
+    ]
+  },
+  "office_address": null,
+  "primary_contact": {
+    "name": "Ben",
+    "phone": null,
+    "email": "info@benselectricsolutionsteam.com"
+  },
+  "services_supported": [],
+  "emergency_definition": [
+    "emergency calls for existing builders",
+    "emergency calls for G&M Pressure Washing managed properties"
+  ],
+  "emergency_routing_rules": {
+    "description": "route emergency calls to Ben's second number",
+    "transfer_to": null,
+    "fallback": null
+  },
+  "non_emergency_routing_rules": {
+    "description": "handle non-emergency calls during business hours, collect info for callback after hours",
+    "during_business_hours": "route to Ben",
+    "after_hours": "collect info for callback"
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 60,
+    "max_retries": 1,
+    "fallback_message": null
+  },
+  "integration_constraints": [],
+  "after_hours_flow_summary": "collect info for callback, except for emergency calls from G&M Pressure Washing",
+  "office_hours_flow_summary": "route calls to Ben, with option to transfer to second number if needed",
+  "questions_or_unknowns": [
+    "second number for Ben",
+    "exact timezone for business hours"
+  ],
+  "notes": "Clara will be set up to forward calls from main business line, with option to transfer to Ben's second number if needed",
+  "extracted_at": "2026-03-04T12:54:00.142356+00:00",
+  "extraction_model": "llama-3.3-70b-versatile"
+}

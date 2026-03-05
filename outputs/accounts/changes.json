@@ -1,0 +1,67 @@
+{
+  "version": "v2",
+  "updated_at": "2026-03-05T04:15:03.601020+00:00",
+  "changes": [
+    {
+      "field": "business_hours.schedule[0].days",
+      "old_value": null,
+      "new_value": "Monday to Friday",
+      "reason": "specified in onboarding call"
+    },
+    {
+      "field": "business_hours.schedule[0].start",
+      "old_value": null,
+      "new_value": "8:30",
+      "reason": "specified in onboarding call"
+    },
+    {
+      "field": "business_hours.schedule[0].end",
+      "old_value": null,
+      "new_value": "5:00",
+      "reason": "specified in onboarding call"
+    },
+    {
+      "field": "service_call_fee",
+      "old_value": null,
+      "new_value": "$115",
+      "reason": "specified in onboarding call"
+    },
+    {
+      "field": "hourly_rate",
+      "old_value": null,
+      "new_value": "$98",
+      "reason": "specified in onboarding call"
+    },
+    {
+      "field": "preferred_email_address",
+      "old_value": null,
+      "new_value": "info@bens-electric-solutions-team.com",
+      "reason": "specified in onboarding call"
+    },
+    {
+      "field": "after_hours_dispatch",
+      "old_value": null,
+      "new_value": false,
+      "reason": "specified in onboarding call"
+    },
+    {
+      "field": "emergency_client",
+      "old_value": null,
+      "new_value": {
+        "name": "G&M Pressure Washing",
+        "address": null,
+        "primary_contact": "Shelly"
+      },
+      "reason": "specified in onboarding call"
+    }
+  ],
+  "fields_added": [
+    "service_call_fee",
+    "hourly_rate",
+    "preferred_email_address",
+    "after_hours_dispatch",
+    "emergency_client"
+  ],
+  "fields_removed": [],
+  "summary": "Updated business hours, added service call fee and hourly rate, specified preferred email address and after hours dispatch, and added emergency client information"
+}
